@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+}
+
+.role {
+    text-align: center;
+    color: gray;
+}
+
+hr {
+    margin: 20px 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+}
